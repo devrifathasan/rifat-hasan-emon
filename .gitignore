@@ -10,6 +10,7 @@ lerna-debug.log*
 # Diagnostic & local backup folders
 _backup_pre_audit
 scripts
+push-to-github.bat
 
 # Dependencies (Never upload to GitHub - Vercel installs automatically)
 node_modules/
